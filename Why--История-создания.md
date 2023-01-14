@@ -19,4 +19,5 @@
 [CSound](https://github.com/csound/csound)  
 [OpenUtau](https://github.com/stakira/OpenUtau)  
 [Ossia Score](https://github.com/OSSIA/score)  
-[GoDAW](https://github.com/QuadCubedStudios/GoDAW)  
+[GoDAW](https://github.com/QuadCubedStudios/GoDAW) 
+[Chataigne](https://github.com/benkuper/Chataigne)
