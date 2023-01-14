@@ -20,4 +20,7 @@
 [OpenUtau](https://github.com/stakira/OpenUtau)  
 [Ossia Score](https://github.com/OSSIA/score)  
 [GoDAW](https://github.com/QuadCubedStudios/GoDAW)  
-[Chataigne](https://github.com/benkuper/Chataigne)
+[Chataigne](https://github.com/benkuper/Chataigne)  
+[Sonic Pi](https://github.com/sonic-pi-net/sonic-pi)  
+[VCV Rack](https://github.com/VCVRack/Rack)  
+[Faust](https://github.com/grame-cncm/faust)  
